@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: it-market-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m app.main
